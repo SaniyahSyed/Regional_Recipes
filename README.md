@@ -41,7 +41,9 @@ To set up the project locally, follow these steps:
 
 **Clone the repository:**
  ```bash
-    git clone https://gitlab.com/Vasavika5316/regional_recipes.git
+
+ git clone https://gitlab.com/Vasavika5316/regional_recipes.git
+```
 
 **Navigate to the project directory:**
 
