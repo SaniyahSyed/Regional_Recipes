@@ -19,13 +19,15 @@ Regional Recipes  is a tool designed to assist users in discovering mouthwaterin
 1. Select a state from the interactive map.
 2. Explore the recommended recipes for that state.
 3. Select a recipe to view its details.
+
 **Viewing Recipe Details**
+
 1. Click on a specific recipe.
 2. View the list of ingredients and the preparation procedure.
 
 **Dependencies**
 
-List of software, libraries, or tools that this project depends on:**
+**List of software, libraries, or tools that this project depends on:**
 
 - Python: 3.6 or higher
 - Pillow: 10.2.0
