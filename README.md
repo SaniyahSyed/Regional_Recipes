@@ -12,9 +12,9 @@ Regional Recipes  is a tool designed to assist users in discovering mouthwaterin
 - Recommended Recipes: Get personalized recommendations for famous and local recipes from the selected state.
 - Recipe Details: Select a specific recipe to view its ingredients and preparation procedure.
 
-**Usage
+**Usage**
 
-Getting Started**
+**Getting Started**
 
 1. Select a state from the interactive map.
 2. Explore the recommended recipes for that state.
@@ -23,7 +23,7 @@ Getting Started**
 1. Click on a specific recipe.
 2. View the list of ingredients and the preparation procedure.
 
-**Dependencies
+**Dependencies**
 
 List of software, libraries, or tools that this project depends on:**
 
