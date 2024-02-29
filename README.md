@@ -47,6 +47,7 @@ To set up the project locally, follow these steps:
 **Navigate to the project directory:**
 
 cd regional_recipes
+
 (Optional) Download and install DB Browser for SQLite from the official website.
 
 **Getting Started**
