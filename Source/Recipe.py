@@ -381,7 +381,7 @@ class Home:
         sid=sid[0]
         conn.close()
         if(id==1):
-            back_button = tk.Button(window, text="BACK", font=font_lbl, command=lambda: self.recommended(sid),bg="grey",fg="white")
+            back_button = tk.Button(window, text="BACK", font=font_lbl, command=lambda:self.recommended(sid),bg="grey",fg="white")
             back_button.place(x=100, y=550)
         else:
             back_button = tk.Button(window, text="BACK", font=font_lbl, command=lambda: self.recipes(sid),bg="grey",fg="white")
