@@ -42,7 +42,7 @@ class Home:
         left_frame.pack(side='left')
         right_frame = Frame(self.user_frame, width=400, height=600, bg='lightgrey')
         right_frame.pack(side='right')
-        self.suser_logo = Image.open('../assets/login.jpg')
+        self.suser_logo = Image.open('../assets/signup.jpg')
         self.suser_logo = self.suser_logo.resize((120, 120))
         self.suser_logo = ImageTk.PhotoImage(self.suser_logo)
         self.suser_logo_lbl = Label(left_frame, image=self.suser_logo)
@@ -61,7 +61,7 @@ class Home:
         self.suser_pass_entry.place(x=220, y=330)
         self.suser_btn = Button(left_frame, text='SIGNUP', font=font_lbl, command=self.register_user,bg="blue",fg="white")
         self.suser_btn.place(x=180, y=380)
-        self.user_logo = Image.open('../assets/signup.png')
+        self.user_logo = Image.open('../assets/login.png')
         self.user_logo = self.user_logo.resize((120, 120))
         self.user_logo = ImageTk.PhotoImage(self.user_logo)
         self.user_logo_lbl = Label(right_frame, image=self.user_logo)
@@ -382,12 +382,12 @@ class Home:
         conn.close()
         if(id==1):
             back_button = tk.Button(window, text="BACK", font=font_lbl, command=lambda: self.recommended(sid),bg="grey",fg="white")
-            back_button.place(x=480, y=550)
+            back_button.place(x=100, y=550)
         else:
             back_button = tk.Button(window, text="BACK", font=font_lbl, command=lambda: self.recipes(sid),bg="grey",fg="white")
-            back_button.place(x=480, y=550)
+            back_button.place(x=100, y=550)
         out_button = tk.Button(window, text="LOGOUT", font = font_lbl, command=self.signup_login,fg="white",bg="red")
-        out_button.place(x=550,y=550)
+        out_button.place(x=170,y=550)
 
 home = Home(window)
 window.mainloop()
